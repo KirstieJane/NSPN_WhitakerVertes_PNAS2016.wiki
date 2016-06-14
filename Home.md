@@ -1,0 +1,9 @@
+Welcome to the NSPN_WhitakerVertes_PNAS2016 wiki!
+
+This wiki is a work in progress. If the links below do not contain the answer to your question, please check out the currently [open issues](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/issues) to see if anyone else has the same problem, or [open a new issue](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/issues/new) and provide as much information as possible.
+
+Table of Contents:
+
+* FAQs
+  * Why have both figshare and GitHub repositories?
+  * Why are there so many different items in the figshare repository?
