@@ -2,13 +2,20 @@
 
 This information is copied and pasted from the supplementary information associated with the NSPN manuscript *"Adolescence is associated with genomically patterned consolidation of the hubs of the human brain connectome"*.
 
+Contents:
+  * [Data](#data)
+  * [Analysis Code](#analysis-code)
+    * [Dependencies](#dependencies)
+  * [Results](#results)
+  * [Supplementary Files](#supplementary-files)
+
 ### Data
 
 All data to replicate the analyses presented here are available for download from the **DATA.zip** compressed directory contained within the project’s figshare repository: [NSPN: Adolescent consolidation of human connectome hubs](https://figshare.com/projects/NSPN_Adolescent_consolidation_of_human_connectome_hubs/4710).
 
 DATA.zip download link: https://dx.doi.org/10.6084/m9.figshare.2057796
 
-This directory has already been downloaded and unzipped into this GitHub repository [here](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/blob/master/DATA)
+This directory has already been downloaded and unzipped into this GitHub repository [here](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/blob/master/DATA).
 
 Specifically, **DATA.zip** contains:
 
@@ -31,8 +38,15 @@ Specifically, **DATA.zip** contains:
 
 All analysis code necessary to replicate the analyses presented in the paper is available for download from the **SCRIPTS.zip** compressed directory contained within the project’s [figshare repository](https://figshare.com/projects/NSPN_Adolescent_consolidation_of_human_connectome_hubs/4710). **NSPN_CorticalMyelination_AnalysisWrapper.py** calls all other functions (stored in the **SCRIPTS** folder) and gives a clear explanation of the analysis steps, including the automated creation of figures and tables.
 
-**SCRIPTS.zip** download link: https://dx.doi.org/10.6084/m9.figshare.2057805 
+**SCRIPTS.zip** download link: https://dx.doi.org/10.6084/m9.figshare.2057805
+
+This directory has already been downloaded and unzipped into this GitHub repository [here](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/blob/master/SCRIPTS).
+
 **NSPN_CorticalMyelination_AnalysisWrapper.py** download link: https://dx.doi.org/10.6084/m9.figshare.2057808 
+
+This file has already been downloaded into this GitHub repository [here](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/blob/master/NSPN_CorticalMyelination_AnalysisWrapper.py).
+
+#### Dependencies
 
 The analysis code is dependent on the following software packages:
 
@@ -55,6 +69,7 @@ MiKTeX | http://miktex.org/ | 2.9
 
 
 ### Results
+
 The results folder is not necessary and will be created by the analysis code if it does not already exist. However, many of the results presented here rely on permutation tests and therefore results may not be identical across different runs of the same analysis code. We encourage readers to replicate the analyses themselves (as we have done many times) but provide in the project’s [figshare repository](https://figshare.com/projects/NSPN_Adolescent_consolidation_of_human_connectome_hubs/4710) the specific output files that were used in the creation of this manuscript.
 
 The results folder is very large and exceeds figshare’s file size limits. Therefore, it has been split into four parts within the project’s figshare repository. The discovery, validation and complete analyses are provided separately (**DISCOVERY.zip**, **VALIDATION.zip** and **COMPLETE.zip**), with a compressed folder containing the remaining directories that integrate those results as a fourth file **CT_MT_ANALYSES.zip**.
@@ -69,10 +84,14 @@ The **DISCOVERY**, **VALIDATION** and **COMPLETE** directories should be unzippe
 
 **COMPLETE.zip** download link: https://dx.doi.org/10.6084/m9.figshare.2057820 
 
+These directories have already been downloaded, unzipped and appropriately reorganised into this GitHub repository [here](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/blob/master/CT_MT_ANALYSES).
+
 ### Supplementary Files
 All supplemental files have been uploaded to the project’s [figshare repository](https://figshare.com/projects/NSPN_Adolescent_consolidation_of_human_connectome_hubs/4710) as **SUPPLEMENTAL_FILES.zip**.
 
 **SUPPLEMENTAL_FILES.zip** download link: https://dx.doi.org/10.6084/m9.figshare.1618810
+
+This directory has already been downloaded and unzipped into this GitHub repository [here](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/blob/master/SUPPLEMENTARY_FILES).
 
 Specifically, **SUPPLEMENTAL_FILES.zip** contains:
 * **WhitakerVertes_PLSEnrichmentGeneList.xlsx**: This file contains the list of significant enrichment terms for both the most positively weighted (up-regulated) genes and the most negatively weighted (down-regulated) genes in the second PLS component (PLS2) separately for the discovery, validation and complete cohorts. The enrichment of down-regulated genes was obtained by providing the inverse ranking of genes to the GOrilla software tool. Redundant terms, as determined by the REVIGO online software tool, are shaded in grey in the supplementary file, to highlight the most meaningful GO annotations. We also shaded out terms annotated to over 1000 genes given their generality (for example “cell communication”).
