@@ -4,6 +4,6 @@ This wiki is a work in progress. If the links below do not contain the answer to
 
 Table of Contents:
 
-* FAQs[https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/FAQs]
+* [FAQs](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/FAQs)
   * [Why have both figshare and GitHub repositories?](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/FAQs#why-have-both-figshare-and-github-repositories)
-  * Why are there so many different items in the figshare repository?(https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/FAQs#why-are-there-so-many-different-items-in-the-figshare-repository)
+  * [Why are there so many different items in the figshare repository?](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/FAQs#why-are-there-so-many-different-items-in-the-figshare-repository)
