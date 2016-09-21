@@ -4,6 +4,7 @@ This information is copied and pasted from the supplementary information associa
 
 Contents:
   * [Data](#data)
+  * [Freesurfer Parcellation](#freesurfer-parcellation)
   * [Analysis Code](#analysis-code)
     * [Dependencies](#dependencies)
   * [Results](#results)
@@ -44,6 +45,17 @@ Specifically, **DATA.zip** contains:
   * **CorticalLayers_schematic_cells.jpg**: This image is represented in Fig. 2c.
   * **CorticalLayers_schematic_methods.jpg**: This image is represented in Fig. 2a.
   * **Fig3_Enrich_withColourBar.png**: This image is represented in Fig. 3g.
+
+### Freesurfer Parcellation
+
+The freesurfer parcellation files we used to match up our participants to a standard parcellation are available for download from the **FS_SUBJECTS.zip** compressed directory contained within the project's [figshare repository](https://figshare.com/projects/NSPN_Adolescent_consolidation_of_human_connectome_hubs/4710). Many files are shipped with freesurfer as standard and we provide them here to aid in the reproducibility of our analyses. The files we created are in the [parcellation](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/tree/master/FS_SUBJECTS/fsaverageSubP/parcellation) and [label](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/tree/master/FS_SUBJECTS/fsaverageSubP/label) directories.
+
+* **500.names.txt**: The list of regions in the parcellation. Note that there are 41 non-cortical regions at the beginning of this file. All analyses removed these 41 regions to leave a list of 308 cortical region.
+
+* **500.centroids.txt**: The x, y, z coordinates of all of the regions in **500.names.txt**. (Note again that the first 41 entries are non-cortical and were not included in our analyses).
+
+* **?h.500.aparc.annot**: These are the freesurfer style "annot" files delineating the 308 cortical regions for the left and right hemispheres separately.
+
 
 ### Analysis Code
 
