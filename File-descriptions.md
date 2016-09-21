@@ -25,6 +25,17 @@ Specifically, **DATA.zip** contains:
 
 * **PLS_gene_predictor_vars.csv**: Gene expression matrix containing gene-expression for each of 20,737 genes at each of the 306 (of 308) cortical regions that had usable data from the AIBS data set.
 
+    You can match up the names of the regions with the [500.names.txt file](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/blob/master/FS_SUBJECTS/fsaverageSubP/parcellation/500.names.txt) in the [FS_SUBJECTS/fsaverageSubP/parcellation](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/tree/master/FS_SUBJECTS/fsaverageSubP/parcellation) directory. We excluded subcortical regions for these analyses, so you have to first exclude the first 41 rows in the **500.names.txt** file.
+
+    For example, the column in **PLS_gene_predictor_vars.csv** that starts with `0` corresponds to *lh_bankssts_part1*, and column `1` corresponds to *lh_bankssts_part2*.
+
+    You may not spot it, but the column headings in **PLS_gene_predictor_vars.csv** don't just increase by one. There are two missing indices:
+
+     * 38  : lh_lateraloccipital_part8
+     * 213 : rh_parahippocampal_part1
+
+    These are the two regions that did not have usable data from the AIBS dataset and were therefore excluded from the gene analyses.
+
 * **Candidate_genes_oligo.csv**: The list of genes from the oligodendrocyte candidate gene set along with their index in the whole-genome gene expression matrix.
 
 * **Candidate_genes_schizophrenia.csv**: The list of genes from the schizophrenia-risk candidate gene set along with their index in the whole-genome gene expression matrix.
