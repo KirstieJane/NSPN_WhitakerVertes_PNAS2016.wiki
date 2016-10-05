@@ -5,8 +5,10 @@ This wiki is a work in progress. If the links below do not contain the answer to
 
 ### Table of Contents:
 
-* [File descriptions](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/File-descriptions)
-* [Wrappers help](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/Wrappers-help) - handy dandy `bash` command line tools to run analyses
+* [File descriptions](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/File-descriptions): A detailed description of all the files needed to replicate the analyses.
+
+* [Wrappers help](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/Wrappers-help): Handy dandy command line tools to run analyses on your own data.
+
 * [FAQs](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/FAQs)
   * [Why have both figshare and GitHub repositories?](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/FAQs#why-have-both-figshare-and-github-repositories)
   * [Why are there so many different items in the figshare repository?](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/wiki/FAQs#why-are-there-so-many-different-items-in-the-figshare-repository)
