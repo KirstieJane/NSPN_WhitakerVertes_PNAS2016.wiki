@@ -84,3 +84,6 @@ optional arguments:
 
 Author: Kirstie Whitaker <kw401@cam.ac.uk>
 ```
+***Question***: Do the centroids (x, y, z coordinates) need to be in any particular coordinate system? 
+
+***Answer***: No, the code should work with x, y, z coordinates in any system. It was originally written assuming that the regions would be in MNI space as they need to be the same regions across people and that's the most common standard space. The coordinates are necessary to calculate the *total_dist*, *av_dist* and *interhem* nodal measures. Note that the interhemispheric measure assumes that negative x values are in the left hemisphere and positive values in the right hemisphere. The code shouldn't crash, you just might end up with odd values there if you don't use MNI standard space!
