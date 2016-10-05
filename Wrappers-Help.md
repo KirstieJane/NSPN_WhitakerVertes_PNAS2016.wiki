@@ -24,8 +24,9 @@ a list of region names and (optional) covariates.
 positional arguments:
   regional_measures_file
                         CSV file that contains regional values for each participant.
-                        Column labels should be the region names or covariate variable names.
-                        All participants in the file will be included in the correlation matrix.
+                        Column labels should be the region names or covariate variable
+                        names. All participants in the file will be included in the
+                        correlation matrix.
   names_file            Text file that contains the names of each region to be included
                         in the correlation matrix. One region name on each line.
   output_name           File name of the output correlation matrix.
@@ -34,9 +35,9 @@ positional arguments:
 optional arguments:
   -h, --help            show this help message and exit
   --covars_file covars_file
-                        Text file that contains the names of variables that should be covaried
-                        for each regional measure before the creation of the correlation matrix.
-                        One variable name on each line.
+                        Text file that contains the names of variables that should be
+                        covaried for each regional measure before the creation of the
+                        correlation matrix. One variable name on each line.
                           Default: None
   --names_308_style     Include this flag if your names are in the NSPN 308
                         parcellation style (which means you have 41 subcortical regions)
