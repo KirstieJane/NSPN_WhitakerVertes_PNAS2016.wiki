@@ -8,7 +8,7 @@ If you have any questions about these commands please [open a new issue](https:/
 
 **Contents:**
 * [Correlation matrix from regional measures file: `corrmat_from_regionalmeasures.py`](#correlation-matrix-from-regional-measures-file)
-* [Network analyses from correlation matrix: `network_analysis_from_corrmat.py`](#Network-analyses-from-correlation-matrix)
+* [Network analysis from correlation matrix: `network_analysis_from_corrmat.py`](#network-analysis-from-correlation-matrix)
 
 ### Correlation matrix from regional measures file
 
@@ -45,7 +45,7 @@ optional arguments:
 Author: Kirstie Whitaker <kw401@cam.ac.uk>
 ```
 
-### Network analyses from correlation matrix
+### Network analysis from correlation matrix
 
 ```
 usage: network_analysis_from_corrmat.py [-h] [-c cost] [-n n_rand]
