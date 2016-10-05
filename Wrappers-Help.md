@@ -37,10 +37,12 @@ optional arguments:
                         Text file that contains the names of variables that should be covaried
                         for each regional measure before the creation of the correlation matrix.
                         One variable name on each line.
+                          Default: None
   --names_308_style     Include this flag if your names are in the NSPN 308
                         parcellation style (which means you have 41 subcortical regions)
                         that are still in the names files and that
-                        the names are in <hemi>_<DK-region>_<part> format
+                        the names are in <hemi>_<DK-region>_<part> format.
+                          Default: False
 
 Author: Kirstie Whitaker <kw401@cam.ac.uk>
 ```
@@ -76,7 +78,8 @@ optional arguments:
   --names_308_style     Include this flag if your names are in the NSPN 308
                         parcellation style (which means you have 41 subcortical regions)
                         that are still in the names and centroids files and that
-                        the names are in <hemi>_<DK-region>_<part> format
+                        the names are in <hemi>_<DK-region>_<part> format.
+                          Default: False
 
 Author: Kirstie Whitaker <kw401@cam.ac.uk>
 ```
